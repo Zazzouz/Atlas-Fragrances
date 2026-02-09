@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Atlas Fragrances - visit our Brooklyn studio, call, email, or send us a message. We'd love to hear from you.">
+    <title>Contact | Atlas Fragrances</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Atlas Fragrances</a>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Products</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>We'd love to hear from you.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <div class="info-block">
+                        <h3>Visit Our Studio</h3>
+                        <p>248 Willow Lane<br>Brooklyn, NY 11211</p>
+                    </div>
+                    <div class="info-block">
+                        <h3>Hours</h3>
+                        <p>Tuesday – Saturday: 10am – 6pm<br>Sunday & Monday: Closed</p>
+                    </div>
+                    <div class="info-block">
+                        <h3>Phone & Email</h3>
+                        <p>(718) 555-0192<br>hello@atlasfragrances.com</p>
+                    </div>
+                    <div class="info-block">
+                        <h3>What to Expect</h3>
+                        <p>Our studio is a calm space where you can sample scents without pressure. Walk-ins welcome, but appointments guarantee dedicated time with our team.</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h2>Send a Message</h2>
+                    <p class="form-note">Have a question about an order, want to schedule an appointment, or just curious about our scents? Drop us a line.</p>
+
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-message" id="name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject">
+                                <option value="general">General Inquiry</option>
+                                <option value="order">Order Question</option>
+                                <option value="appointment">Book an Appointment</option>
+                                <option value="wholesale">Wholesale Inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="error-message" id="message-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+
+                    <div id="form-success" class="form-success hidden">
+                        <h3>Message Sent!</h3>
+                        <p>Thanks for reaching out. We typically respond within 1–2 business days.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-cream">
+            <div class="container">
+                <h2 class="section-title">Find Us</h2>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-73.95838948459418!3d40.71277527933185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25bdf4c6c3b5f%3A0xb9c4a9f7e4c1e5!2sWilliamsburg%2C%20Brooklyn%2C%20NY!5e0!3m2!1sen!2sus!4v1629901234567!5m2!1sen!2sus"
+                        width="100%"
+                        height="350"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        title="Map showing Atlas Fragrances location in Brooklyn">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-section">
+                <h4>Atlas Fragrances</h4>
+                <p>Modern scents for everyday moments.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="services.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>248 Willow Lane<br>Brooklyn, NY 11211</p>
+                <p>(718) 555-0192<br>hello@atlasfragrances.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Atlas Fragrances. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
